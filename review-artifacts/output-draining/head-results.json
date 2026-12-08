@@ -1,0 +1,134 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "utf8Mode": 1,
+  "sourceSha256": "22d042c5fac58a6dce43347fc8f7e0c950cc99986b6bd3cb1bc00d14df81fee5",
+  "chunkChars": 8192,
+  "results": [
+    {
+      "case": "empty",
+      "passed": true,
+      "checks": {
+        "returncode": true,
+        "stdout": true,
+        "stderr": true,
+        "displayed_stdout": true,
+        "displayed_stderr": true
+      },
+      "expected_stdout_chars": 0,
+      "actual_stdout_chars": 0,
+      "expected_stderr_chars": 0,
+      "actual_stderr_chars": 0
+    },
+    {
+      "case": "short",
+      "passed": true,
+      "checks": {
+        "returncode": true,
+        "stdout": true,
+        "stderr": true,
+        "displayed_stdout": true,
+        "displayed_stderr": true
+      },
+      "expected_stdout_chars": 5,
+      "actual_stdout_chars": 5,
+      "expected_stderr_chars": 7,
+      "actual_stderr_chars": 7
+    },
+    {
+      "case": "exact_chunk",
+      "passed": true,
+      "checks": {
+        "returncode": true,
+        "stdout": true,
+        "stderr": true,
+        "displayed_stdout": true,
+        "displayed_stderr": true
+      },
+      "expected_stdout_chars": 8192,
+      "actual_stdout_chars": 8192,
+      "expected_stderr_chars": 8192,
+      "actual_stderr_chars": 8192
+    },
+    {
+      "case": "stdout_over_boundary",
+      "passed": true,
+      "checks": {
+        "returncode": true,
+        "stdout": true,
+        "stderr": true,
+        "displayed_stdout": true,
+        "displayed_stderr": true
+      },
+      "expected_stdout_chars": 8193,
+      "actual_stdout_chars": 8193,
+      "expected_stderr_chars": 0,
+      "actual_stderr_chars": 0
+    },
+    {
+      "case": "stderr_over_boundary",
+      "passed": true,
+      "checks": {
+        "returncode": true,
+        "stdout": true,
+        "stderr": true,
+        "displayed_stdout": true,
+        "displayed_stderr": true
+      },
+      "expected_stdout_chars": 0,
+      "actual_stdout_chars": 0,
+      "expected_stderr_chars": 8193,
+      "actual_stderr_chars": 8193
+    },
+    {
+      "case": "both_multiple_chunks",
+      "passed": true,
+      "checks": {
+        "returncode": true,
+        "stdout": true,
+        "stderr": true,
+        "displayed_stdout": true,
+        "displayed_stderr": true
+      },
+      "expected_stdout_chars": 24593,
+      "actual_stdout_chars": 24593,
+      "expected_stderr_chars": 16393,
+      "actual_stderr_chars": 16393
+    },
+    {
+      "case": "unicode_multiple_chunks",
+      "passed": true,
+      "checks": {
+        "returncode": true,
+        "stdout": true,
+        "stderr": true,
+        "displayed_stdout": true,
+        "displayed_stderr": true
+      },
+      "expected_stdout_chars": 24593,
+      "actual_stdout_chars": 24593,
+      "expected_stderr_chars": 16393,
+      "actual_stderr_chars": 16393
+    },
+    {
+      "case": "nonzero_exit",
+      "passed": true,
+      "checks": {
+        "returncode": true,
+        "stdout": true,
+        "stderr": true,
+        "displayed_stdout": true,
+        "displayed_stderr": true
+      },
+      "expected_stdout_chars": 24593,
+      "actual_stdout_chars": 24593,
+      "expected_stderr_chars": 16393,
+      "actual_stderr_chars": 16393
+    },
+    {
+      "case": "live_child_timeout",
+      "passed": true
+    }
+  ],
+  "sourceCommit": "8d3996cd3638b1315486593de4094d09fe7ced6b",
+  "sourceUrl": "https://github.com/in-toto/in-toto/blob/8d3996cd3638b1315486593de4094d09fe7ced6b/in_toto/runlib.py"
+}
